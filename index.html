@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Question ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+button{
+    padding:12px 28px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>❤️ Do you love me? ❤️</h1>
+
+<button id="yes">Yes 💖</button>
+<button id="no">No 😢</button>
+
+<p id="message"></p>
+</div>
+
+<script>
+document.getElementById("yes").onclick = function(){
+    document.getElementById("message").innerHTML =
+    "<h2>I knew it! ❤️</h2><p>You just made me the happiest person. I love you so much 🥹💕</p>";
+}
+
+document.getElementById("no").onclick = function(){
+    document.getElementById("message").innerHTML =
+    "<h2>That's okay ❤️</h2><p>No pressure. I just wanted to know how you feel. Thank you for being honest.</p>";
+}
+</script>
+
+</body>
+</html>
